@@ -687,4 +687,223 @@
                         <span class="link-desc">الأوراق البحثية والأعمال الأكاديمية المنشورة</span>
                     </a>
 
-                    <a href="https://manhom.com/%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA/%D9%85%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%AE%D8%B6%D9%88%D8%B1/" target="_blank" rel="me noopener" class="link
+                    <a href="https://manhom.com/%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA/%D9%85%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%AE%D8%B6%D9%88%D8%B1/" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">منصة من هم (Manhom)</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">السجل التعريفي الموثق في دليل الشخصيات العربية</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="card-title">الأعمال البحثية المنشورة</h2>
+                <div class="grid-links">
+                    <a href="https://doi.org/10.5281/zenodo.24383073" target="_blank" rel="noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">حوكمة التأمين الصحي الخاص ونزاع التسعيرة في الأردن</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">ورقة عمل ميدانية — نُشرت على Zenodo بمعرّف DOI ثابت: <bdi>10.5281/zenodo.24383073</bdi></span>
+                    </a>
+
+                    <a href="https://doi.org/10.5281/zenodo.24637531" target="_blank" rel="noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">حوكمة المفصل المالي وأثر خلل التعيين والرقابة في التعثر المؤسسي</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">ورقة عمل ميدانية — نُشرت على Zenodo بمعرّف DOI ثابت: <bdi>10.5281/zenodo.24637531</bdi></span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2 class="card-title">الشبكات والمنصات المهنية</h2>
+                <div class="grid-links">
+                    <a href="https://www.linkedin.com/in/mohannad-alkhdoor" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">الملف المهني (LinkedIn)</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">التواصل المؤسسي والتسلسل الخبراتي</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/mohannad.alkhdoor" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">الصفحة الشخصية (Facebook)</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">التواصل المباشر والتفاعل العام</span>
+                    </a>
+
+                    <a href="https://www.google.com/search?kgmid=/g/11z6t_9bhz" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">بطاقة جوجل</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">بطاقة المعلومات الشخصية في نتائج البحث</span>
+                    </a>
+
+                    <a href="https://www.google.com/maps/contrib/116559448916119635097" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">ملف Google Maps</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">مرشد محلي معتمد</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <nav class="footer-links" aria-label="روابط المدونة">
+                <a href="https://www.mohannad-alkhdoor.org/p/blog-page.html">عن الكاتب</a>
+                <a href="https://www.mohannad-alkhdoor.org/p/blog-page_29.html">فهرس المقالات</a>
+                <a href="https://www.mohannad-alkhdoor.org/p/blog-page_21.html">بيان إخلاء المسؤولية</a>
+                <a href="https://www.mohannad-alkhdoor.org/p/blog-page_10.html">تواصل معي</a>
+            </nav>
+            <p>آخر تحديث للصفحة: <time datetime="2026-12-03">3 ديسمبر 2026</time></p>
+            <p>&copy; جميع الحقوق محفوظة — مهند الخضور | دليل المحتوى والأرشيف</p>
+        </footer>
+
+    </div>
+
+    <script>
+    (function () {
+        var entries = [];
+
+        // دالة الاستدعاء العامة التي يستدعيها ملف الخلاصة من المدونة (JSONP)
+        window.loadBloggerPosts = function (data) {
+            if (data && data.feed && data.feed.entry) {
+                entries = data.feed.entry;
+            }
+        };
+
+        // توحيد النص العربي: إزالة التشكيل وتوحيد الألف والياء والتاء المربوطة
+        function norm(s) {
+            return (s || '').toLowerCase()
+                .replace(/[\u064B-\u0652\u0640]/g, '')
+                .replace(/[إأآ]/g, 'ا')
+                .replace(/ى/g, 'ي')
+                .replace(/ة/g, 'ه')
+                .trim();
+        }
+
+        // تحويل HTML إلى نص بدون تنفيذ أي شيفرة
+        function toText(html) {
+            try {
+                return (new DOMParser().parseFromString(html || '', 'text/html').body.textContent || '').trim();
+            } catch (e) {
+                return '';
+            }
+        }
+
+        function el(tag, cls, text) {
+            var e = document.createElement(tag);
+            if (cls) e.className = cls;
+            if (text !== undefined) e.textContent = text;
+            return e;
+        }
+
+        var input = document.getElementById('searchInput');
+        var container = document.getElementById('blogger-feed-container');
+        var cards = document.querySelectorAll('main > section.card');
+
+        function filterStatic(q) {
+            for (var c = 0; c < cards.length; c++) {
+                var card = cards[c];
+                var items = card.querySelectorAll('.link-item, .wikidata-card');
+                if (!q) {
+                    card.style.display = '';
+                    for (var i = 0; i < items.length; i++) items[i].style.display = '';
+                    continue;
+                }
+                var own = '';
+                var head = card.querySelector('.card-title');
+                if (head) own += ' ' + head.textContent;
+                var ps = card.querySelectorAll('.card-p');
+                for (var p = 0; p < ps.length; p++) own += ' ' + ps[p].textContent;
+                var ownMatch = norm(own).indexOf(q) !== -1;
+
+                var any = false;
+                for (var j = 0; j < items.length; j++) {
+                    var m = norm(items[j].textContent).indexOf(q) !== -1;
+                    items[j].style.display = m ? '' : 'none';
+                    if (m) any = true;
+                }
+                if (!any && ownMatch) {
+                    for (var k = 0; k < items.length; k++) items[k].style.display = '';
+                }
+                card.style.display = (any || ownMatch) ? '' : 'none';
+            }
+        }
+
+        function renderBlogResults(q) {
+            container.innerHTML = '';
+            if (!q) { container.style.display = 'none'; return; }
+
+            var matches = [];
+            for (var n = 0; n < entries.length; n++) {
+                var entry = entries[n];
+                var title = entry.title ? entry.title.$t : '';
+                var raw = entry.summary ? entry.summary.$t : (entry.content ? entry.content.$t : '');
+                var snippet = toText(raw);
+                if (norm(title).indexOf(q) === -1 && norm(snippet).indexOf(q) === -1) continue;
+
+                var link = '';
+                if (entry.link) {
+                    for (var l = 0; l < entry.link.length; l++) {
+                        if (entry.link[l].rel === 'alternate' && /^https?:\/\//.test(entry.link[l].href)) {
+                            link = entry.link[l].href;
+                            break;
+                        }
+                    }
+                }
+                if (!link) continue;
+                matches.push({ title: title, link: link, snippet: snippet.substring(0, 100) + (snippet.length > 100 ? '...' : '') });
+            }
+
+            if (!matches.length) { container.style.display = 'none'; return; }
+
+            var section = el('section', 'card live-results');
+            var h2 = el('h2', 'card-title');
+            h2.appendChild(el('span', '', 'نتائج البحث من المدونة (' + matches.length + ')'));
+            h2.appendChild(el('span', 'live-tag', '• بحث حي'));
+            section.appendChild(h2);
+
+            var grid = el('div', 'grid-links');
+            for (var r = 0; r < matches.length; r++) {
+                var a = el('a', 'link-item');
+                a.href = matches[r].link;
+                a.target = '_blank';
+                a.rel = 'noopener';
+                var header = el('div', 'link-header');
+                header.appendChild(el('span', 'link-name', matches[r].title));
+                header.appendChild(el('span', 'link-arrow', '\u2197'));
+                a.appendChild(header);
+                a.appendChild(el('span', 'link-desc', matches[r].snippet));
+                grid.appendChild(a);
+            }
+            section.appendChild(grid);
+            container.appendChild(section);
+            container.style.display = 'block';
+        }
+
+        function doSearch() {
+            var q = norm(input.value);
+            filterStatic(q);
+            renderBlogResults(q);
+        }
+
+        if (input && container) {
+            input.addEventListener('input', doSearch);
+        }
+    })();
+    </script>
+
+    <!-- ملخص المقالات من المدونة (أخف من الخلاصة الكاملة) لتغذية البحث الحي -->
+    <script src="https://www.mohannad-alkhdoor.org/feeds/posts/summary?alt=json-in-script&amp;callback=loadBloggerPosts&amp;max-results=150" async></script>
+
+</body>
+</html>
