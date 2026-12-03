@@ -7,8 +7,8 @@
     <meta name="description" content="الصفحة التعريفية لـ مهند الخضور، خبير رقابة وتأمين طبي واستراتيجي: روابط المدونة والأعمال البحثية المنشورة على Zenodo، والسجلات المهنية (ORCID وWikidata وLinkedIn)." />
     <meta name="author" content="مهند الخضور" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#0f172a" />
-    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#f1f5f9" />
+    <meta name="color-scheme" content="light" />
     <link rel="canonical" href="https://mohannadalkhdoor.github.io/" />
     <link rel="icon" href="profile.jpg" type="image/jpeg" />
     <link rel="alternate" type="application/rss+xml" title="مدونة مهند الخضور (RSS)" href="https://www.mohannad-alkhdoor.org/feeds/posts/default?alt=rss" />
@@ -45,12 +45,10 @@
     <!-- روابط الملكية والانتماء -->
     <link rel="author" href="https://www.mohannad-alkhdoor.org/p/blog-page.html" />
 
-    <!-- الخط (تحميل غير متزامن حتى لا يعطل عرض الصفحة) -->
+    <!-- تحميل الخط بشكل مباشر مع معايرة البديل لمنع اهتزاز التصميم (CLS = 0) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" />
-    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" /></noscript>
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -293,16 +291,26 @@
     </script>
 
     <style>
+        /* معايرة أبعاد الخط البديل لتطابق خط Alexandria ومنع تغير التصميم التراكمي */
+        @font-face {
+            font-family: 'Alexandria-Fallback';
+            src: local('Tahoma'), local('Segoe UI'), local('Arial');
+            size-adjust: 103%;
+            ascent-override: 96%;
+            descent-override: 26%;
+            line-gap-override: 0%;
+        }
+
         :root {
-            --bg-body: #0f172a;
-            --card-bg: #1e293b;
-            --card-border: #334155;
-            --accent: #2563eb;
-            --accent-hover: #3b82f6;
-            --text-primary: #f8fafc;
-            --text-secondary: #94a3b8;
-            --text-muted: #64748b;
-            --badge-green: #10b981;
+            --bg-body: #f1f5f9;
+            --card-bg: #ffffff;
+            --card-border: #cbd5e1;
+            --accent: #1d4ed8;
+            --accent-hover: #1e40af;
+            --text-primary: #0f172a;
+            --text-secondary: #334155;
+            --text-muted: #475569;
+            --badge-green: #047857;
         }
 
         * {
@@ -312,7 +320,7 @@
         }
 
         body {
-            font-family: 'Alexandria', system-ui, -apple-system, sans-serif;
+            font-family: 'Alexandria', 'Alexandria-Fallback', system-ui, -apple-system, sans-serif;
             background-color: var(--bg-body);
             color: var(--text-primary);
             line-height: 1.8;
@@ -326,14 +334,13 @@
         }
 
         header {
-            background: rgba(30, 41, 59, 0.8);
+            background: var(--card-bg);
             border: 1px solid var(--card-border);
             border-radius: 16px;
             padding: 32px 20px;
             text-align: center;
             margin-bottom: 24px;
-            backdrop-filter: blur(8px);
-            box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+            box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.08);
         }
 
         .profile-wrapper {
@@ -348,7 +355,7 @@
             object-fit: cover;
             object-position: center 20%;
             border: 3px solid var(--accent);
-            box-shadow: 0 0 20px rgba(37, 99, 235, 0.25);
+            box-shadow: 0 4px 14px rgba(29, 78, 216, 0.18);
         }
 
         h1 {
@@ -376,12 +383,13 @@
         }
 
         .tag {
-            background: rgba(15, 23, 42, 0.6);
-            border: 1px solid var(--card-border);
+            background: #eff6ff;
+            border: 1px solid #bfdbfe;
             padding: 4px 12px;
             border-radius: 20px;
             font-size: 0.78rem;
-            color: var(--text-secondary);
+            font-weight: 500;
+            color: #1e40af;
         }
 
         .search-box {
@@ -401,9 +409,13 @@
             transition: border-color 0.2s, box-shadow 0.2s;
         }
 
+        .search-input::placeholder {
+            color: #64748b;
+        }
+
         .search-input:focus {
             border-color: var(--accent);
-            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+            box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
         }
 
         .card {
@@ -412,6 +424,7 @@
             border-radius: 14px;
             padding: 24px;
             margin-bottom: 20px;
+            box-shadow: 0 2px 10px -2px rgba(15, 23, 42, 0.04);
         }
 
         .live-results {
@@ -420,7 +433,7 @@
 
         .card-title {
             font-size: 1.1rem;
-            font-weight: 600;
+            font-weight: 700;
             color: var(--text-primary);
             margin-bottom: 14px;
             padding-bottom: 10px;
@@ -434,7 +447,7 @@
         .live-tag {
             font-size: 0.75rem;
             color: var(--badge-green);
-            font-weight: 500;
+            font-weight: 600;
         }
 
         .card-p {
@@ -448,7 +461,8 @@
         }
 
         .card-p a {
-            color: var(--accent-hover);
+            color: var(--accent);
+            font-weight: 600;
         }
 
         .grid-links {
@@ -462,7 +476,7 @@
             flex-direction: column;
             justify-content: space-between;
             padding: 16px;
-            background: #0f172a;
+            background: #f8fafc;
             border: 1px solid var(--card-border);
             border-radius: 10px;
             text-decoration: none;
@@ -474,7 +488,7 @@
         .link-item:focus-visible {
             border-color: var(--accent);
             transform: translateY(-2px);
-            background: #1e293b;
+            background: #eff6ff;
         }
 
         .link-header {
@@ -487,23 +501,24 @@
 
         .link-name {
             font-size: 0.92rem;
-            font-weight: 600;
+            font-weight: 700;
             color: var(--text-primary);
         }
 
         .link-arrow {
             color: var(--accent);
-            font-size: 0.9rem;
+            font-size: 0.95rem;
+            font-weight: 700;
         }
 
         .link-desc {
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             color: var(--text-muted);
         }
 
         .wikidata-card {
-            background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 100%);
-            border: 1px solid #3730a3;
+            background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+            border: 1px solid #c7d2fe;
             border-radius: 12px;
             padding: 18px;
             display: flex;
@@ -520,30 +535,31 @@
 
         .wd-id {
             font-family: monospace;
-            font-size: 0.88rem;
-            color: #a5b4fc;
+            font-size: 0.9rem;
+            color: #3730a3;
             font-weight: 700;
         }
 
         .wd-title {
-            font-size: 0.82rem;
+            font-size: 0.84rem;
             color: var(--text-secondary);
+            font-weight: 500;
         }
 
         .wd-link {
-            background: #4338ca;
+            background: #3730a3;
             color: #ffffff;
-            padding: 8px 14px;
+            padding: 8px 16px;
             border-radius: 8px;
-            font-size: 0.8rem;
+            font-size: 0.82rem;
             text-decoration: none;
-            font-weight: 500;
+            font-weight: 600;
             white-space: nowrap;
             transition: background 0.2s;
         }
 
         .wd-link:hover {
-            background: #4f46e5;
+            background: #312e81;
         }
 
         footer {
@@ -566,10 +582,11 @@
         .footer-links a {
             color: var(--text-secondary);
             text-decoration: none;
+            font-weight: 500;
         }
 
         .footer-links a:hover {
-            color: var(--text-primary);
+            color: var(--accent);
             text-decoration: underline;
         }
 
@@ -592,7 +609,7 @@
 
         <header>
             <div class="profile-wrapper">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Mohannad_Alkhdoor_2026.jpg" alt="مهند الخضور" class="profile-img" width="110" height="110" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='profile.jpg'" />
+                <img src="profile.jpg" alt="مهند الخضور" class="profile-img" width="110" height="110" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mohannad_Alkhdoor_2026.jpg/240px-Mohannad_Alkhdoor_2026.jpg'" />
             </div>
             <h1>مهند الخضور | دليل المحتوى والأرشيف</h1>
             <p class="subtitle">فهرس توثيقي للتحليلات التنظيمية، المذكرات الإدارية، وسجلات التقييم الإداري</p>
@@ -773,14 +790,12 @@
     (function () {
         var entries = [];
 
-        // دالة الاستدعاء العامة التي يستدعيها ملف الخلاصة من المدونة (JSONP)
         window.loadBloggerPosts = function (data) {
             if (data && data.feed && data.feed.entry) {
                 entries = data.feed.entry;
             }
         };
 
-        // توحيد النص العربي: إزالة التشكيل وتوحيد الألف والياء والتاء المربوطة
         function norm(s) {
             return (s || '').toLowerCase()
                 .replace(/[\u064B-\u0652\u0640]/g, '')
@@ -790,7 +805,6 @@
                 .trim();
         }
 
-        // تحويل HTML إلى نص بدون تنفيذ أي شيفرة
         function toText(html) {
             try {
                 return (new DOMParser().parseFromString(html || '', 'text/html').body.textContent || '').trim();
@@ -899,11 +913,16 @@
         if (input && container) {
             input.addEventListener('input', doSearch);
         }
+
+        // تحميل خلاصة المدونة بعد اكتمال عرض الصفحة لعدم إبطاء الفتح الأول
+        window.addEventListener('load', function () {
+            var s = document.createElement('script');
+            s.src = 'https://www.mohannad-alkhdoor.org/feeds/posts/summary?alt=json-in-script&callback=loadBloggerPosts&max-results=150';
+            s.async = true;
+            document.body.appendChild(s);
+        });
     })();
     </script>
-
-    <!-- ملخص المقالات من المدونة (أخف من الخلاصة الكاملة) لتغذية البحث الحي -->
-    <script src="https://www.mohannad-alkhdoor.org/feeds/posts/summary?alt=json-in-script&amp;callback=loadBloggerPosts&amp;max-results=150" async></script>
 
 </body>
 </html>
