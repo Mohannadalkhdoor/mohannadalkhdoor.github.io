@@ -293,18 +293,18 @@
     </script>
 
     <style>
-        :root {
-        --bg-body: #EEF2F6;
+            :root {
+        --bg-body: #F4F5F7;
         --card-bg: #FFFFFF;
         --card-border: #CBD5E1;
-        --accent: #0284C7;
-        --accent-hover: #0369A1;
-        --text-primary: #1E3A8A;
+        --accent: #6B1D2F;
+        --accent-hover: #002147;
+        --text-primary: #002147;
         --text-secondary: #1E293B;
         --text-muted: #475569;
-        --badge-green: #B45309;
-        }
-
+        --badge-green: #6B1D2F;
+    }
+       
         * {
             box-sizing: border-box;
             margin: 0;
@@ -325,32 +325,34 @@
             margin: 0 auto;
         }
 
-            header {
-        background: linear-gradient(180deg, #F0F9FF 0%, var(--card-bg) 100%);
+                header {
+        background: linear-gradient(180deg, #FDF8F8 0%, var(--card-bg) 100%);
         border: 1px solid var(--card-border);
-        border-top: 4px solid var(--accent);
+        border-top: 4px solid #6B1D2F;
         border-radius: 16px;
         padding: 32px 20px;
         text-align: center;
         margin-bottom: 24px;
-        box-shadow: 0 6px 24px -4px rgba(2, 132, 199, 0.12);
+        box-shadow: 0 6px 24px -4px rgba(0, 33, 71, 0.10);
     }
+
         
         .profile-wrapper {
             display: inline-block;
             margin-bottom: 16px;
         }
 
-            .profile-img {
+     .profile-img {
         width: 110px;
         height: 110px;
         border-radius: 50%;
         object-fit: cover;
         border: 3px solid transparent;
         background: linear-gradient(#FFFFFF, #FFFFFF) padding-box,
-                    linear-gradient(135deg, #1E3A8A, #0D9488) border-box;
-        box-shadow: 0 8px 20px rgba(13, 148, 136, 0.22);
+                    linear-gradient(135deg, #002147, #6B1D2F) border-box;
+        box-shadow: 0 8px 20px rgba(0, 33, 71, 0.18);
     }
+
 
         h1 {
             font-size: 1.45rem;
@@ -377,15 +379,16 @@
             border-top: 1px solid var(--card-border);
         }
 
-                .tag {
-        background: #FEF3C7;
-        border: 1px solid #FDE68A;
+                    .tag {
+        background: #FDF8F8;
+        border: 1px solid #E9D5D8;
         padding: 5px 14px;
         border-radius: 20px;
         font-size: 0.78rem;
         font-weight: 600;
-        color: #92400E;
+        color: #6B1D2F;
     }
+
 
         .search-box {
             margin-bottom: 24px;
