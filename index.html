@@ -45,10 +45,12 @@
     <!-- روابط الملكية والانتماء -->
     <link rel="author" href="https://www.mohannad-alkhdoor.org/p/blog-page.html" />
 
-    <!-- تحميل الخط بشكل مباشر مع معايرة البديل لمنع اهتزاز التصميم (CLS = 0) -->
+    <!-- تحميل الخط بشكل غير متزامن لمنع حظر العرض -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" />
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" />
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" /></noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -291,12 +293,12 @@
     </script>
 
     <style>
-        /* معايرة أبعاد الخط البديل لتطابق خط Alexandria ومنع تغير التصميم التراكمي */
+        /* معايرة الخط البديل للأندرويد وسطح المكتب لمنع قفزة النصوص */
         @font-face {
             font-family: 'Alexandria-Fallback';
-            src: local('Tahoma'), local('Segoe UI'), local('Arial');
-            size-adjust: 103%;
-            ascent-override: 96%;
+            src: local('Noto Sans Arabic'), local('Roboto'), local('Droid Sans'), local('Tahoma'), local('Arial');
+            size-adjust: 110%;
+            ascent-override: 98%;
             descent-override: 26%;
             line-gap-override: 0%;
         }
@@ -320,7 +322,7 @@
         }
 
         body {
-            font-family: 'Alexandria', 'Alexandria-Fallback', system-ui, -apple-system, sans-serif;
+            font-family: 'Alexandria', 'Alexandria-Fallback', sans-serif;
             background-color: var(--bg-body);
             color: var(--text-primary);
             line-height: 1.8;
@@ -609,7 +611,7 @@
 
         <header>
             <div class="profile-wrapper">
-                <img src="profile.jpg" alt="مهند الخضور" class="profile-img" width="110" height="110" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mohannad_Alkhdoor_2026.jpg/240px-Mohannad_Alkhdoor_2026.jpg'" />
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mohannad_Alkhdoor_2026.jpg/220px-Mohannad_Alkhdoor_2026.jpg" alt="مهند الخضور" class="profile-img" width="110" height="110" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='profile.jpg'" />
             </div>
             <h1>مهند الخضور | دليل المحتوى والأرشيف</h1>
             <p class="subtitle">فهرس توثيقي للتحليلات التنظيمية، المذكرات الإدارية، وسجلات التقييم الإداري</p>
@@ -912,6 +914,28 @@
 
         if (input && container) {
             input.addEventListener('input', doSearch);
+        }
+
+        // دعم التصفح المستند إلى وكلاء الذكاء الاصطناعي (WebMCP)
+        if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+            try {
+                navigator.modelContext.registerTool({
+                    name: 'search_alkhdoor_archive',
+                    description: 'البحث في فهرس وأرشيف مهند الخضور والمذكرات الإدارية والأبحاث المنشورة',
+                    inputSchema: {
+                        type: 'object',
+                        properties: {
+                            query: { type: 'string', description: 'كلمة البحث' }
+                        },
+                        required: ['query']
+                    },
+                    execute: function (args) {
+                        input.value = args.query || '';
+                        doSearch();
+                        return { status: 'completed', query: input.value };
+                    }
+                });
+            } catch (e) {}
         }
 
         // تحميل خلاصة المدونة بعد اكتمال عرض الصفحة لعدم إبطاء الفتح الأول
