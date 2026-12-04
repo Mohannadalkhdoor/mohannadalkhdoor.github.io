@@ -45,12 +45,12 @@
     <!-- روابط الملكية والانتماء -->
     <link rel="author" href="https://www.mohannad-alkhdoor.org/p/blog-page.html" />
 
-    <!-- تحميل الخط بشكل غير متزامن لمنع حظر العرض -->
+    <!-- تحميل الخط بشكل غير متزامن مع display=optional لمنع حظر العرض وقفزة التصميم -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" />
-    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
-    <noscript><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=swap" rel="stylesheet" /></noscript>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=optional" />
+    <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=optional" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=optional" rel="stylesheet" /></noscript>
 
     <!-- Schema.org JSON-LD -->
     <script type="application/ld+json">
@@ -293,16 +293,6 @@
     </script>
 
     <style>
-        /* معايرة الخط البديل للأندرويد وسطح المكتب لمنع قفزة النصوص */
-        @font-face {
-            font-family: 'Alexandria-Fallback';
-            src: local('Noto Sans Arabic'), local('Roboto'), local('Droid Sans'), local('Tahoma'), local('Arial');
-            size-adjust: 110%;
-            ascent-override: 98%;
-            descent-override: 26%;
-            line-gap-override: 0%;
-        }
-
         :root {
             --bg-body: #f1f5f9;
             --card-bg: #ffffff;
@@ -322,7 +312,7 @@
         }
 
         body {
-            font-family: 'Alexandria', 'Alexandria-Fallback', sans-serif;
+            font-family: 'Alexandria', system-ui, -apple-system, sans-serif;
             background-color: var(--bg-body);
             color: var(--text-primary);
             line-height: 1.8;
@@ -361,8 +351,9 @@
         }
 
         h1 {
-            font-size: 1.5rem;
+            font-size: 1.45rem;
             font-weight: 700;
+            line-height: 1.4;
             color: var(--text-primary);
             margin-bottom: 8px;
         }
@@ -611,7 +602,7 @@
 
         <header>
             <div class="profile-wrapper">
-                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Mohannad_Alkhdoor_2026.jpg/220px-Mohannad_Alkhdoor_2026.jpg" alt="مهند الخضور" class="profile-img" width="110" height="110" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='profile.jpg'" />
+                <img src="profile.jpg" alt="مهند الخضور" class="profile-img" width="110" height="110" fetchpriority="high" decoding="async" />
             </div>
             <h1>مهند الخضور | دليل المحتوى والأرشيف</h1>
             <p class="subtitle">فهرس توثيقي للتحليلات التنظيمية، المذكرات الإدارية، وسجلات التقييم الإداري</p>
@@ -623,10 +614,10 @@
             </div>
         </header>
 
-        <div class="search-box" role="search">
+        <form class="search-box" id="searchForm" role="search" toolname="search_alkhdoor_archive" tooldescription="البحث في فهرس وأرشيف مهند الخضور والمذكرات الإدارية والأبحاث المنشورة" onsubmit="return false;">
             <label for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">ابحث في المحتوى والأرشيف</label>
-            <input type="search" id="searchInput" class="search-input" placeholder="ابحث في المحتوى والأرشيف..." autocomplete="off" />
-        </div>
+            <input type="search" id="searchInput" name="query" class="search-input" placeholder="ابحث في المحتوى والأرشيف..." autocomplete="off" />
+        </form>
 
         <main>
             <div id="blogger-feed-container" style="display: none;" aria-live="polite"></div>
@@ -916,29 +907,6 @@
             input.addEventListener('input', doSearch);
         }
 
-        // دعم التصفح المستند إلى وكلاء الذكاء الاصطناعي (WebMCP)
-        if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
-            try {
-                navigator.modelContext.registerTool({
-                    name: 'search_alkhdoor_archive',
-                    description: 'البحث في فهرس وأرشيف مهند الخضور والمذكرات الإدارية والأبحاث المنشورة',
-                    inputSchema: {
-                        type: 'object',
-                        properties: {
-                            query: { type: 'string', description: 'كلمة البحث' }
-                        },
-                        required: ['query']
-                    },
-                    execute: function (args) {
-                        input.value = args.query || '';
-                        doSearch();
-                        return { status: 'completed', query: input.value };
-                    }
-                });
-            } catch (e) {}
-        }
-
-        // تحميل خلاصة المدونة بعد اكتمال عرض الصفحة لعدم إبطاء الفتح الأول
         window.addEventListener('load', function () {
             var s = document.createElement('script');
             s.src = 'https://www.mohannad-alkhdoor.org/feeds/posts/summary?alt=json-in-script&callback=loadBloggerPosts&max-results=150';
