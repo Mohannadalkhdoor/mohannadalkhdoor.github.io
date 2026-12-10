@@ -7,7 +7,7 @@
     <meta name="description" content="الصفحة التعريفية لـ مهند الخضور، خبير رقابة وتأمين طبي واستراتيجي: روابط المدونة والأعمال البحثية المنشورة على Zenodo، والسجلات المهنية (ORCID وWikidata وLinkedIn)." />
     <meta name="author" content="مهند الخضور" />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#f1f5f9" />
+    <meta name="theme-color" content="#F4F5F7" />
     <meta name="color-scheme" content="light" />
     <link rel="canonical" href="https://mohannadalkhdoor.github.io/" />
     <link rel="icon" href="profile.jpg" type="image/jpeg" />
@@ -52,7 +52,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=optional" rel="stylesheet" media="print" onload="this.media='all'" />
     <noscript><link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&amp;display=optional" rel="stylesheet" /></noscript>
 
-    <!-- Schema.org JSON-LD -->
+    <!-- Schema.org JSON-LD (Synced with Master Blog Schema) -->
     <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -64,21 +64,49 @@
       "name": "مهند الخضور | خبير رقابة وتأمين طبي واستراتيجي — دليل المحتوى والأرشيف",
       "description": "فهرس توثيقي ومرجع للمذكرات الإدارية والتحليلات التنظيمية والأعمال البحثية المنشورة",
       "inLanguage": "ar-JO",
-      "dateModified": "2026-12-04T00:00:00+03:00",
+      "dateModified": "2026-12-10T00:00:00+03:00",
       "isPartOf": {
         "@id": "https://mohannadalkhdoor.github.io/#website"
       },
-      "about": {
-        "@id": "https://www.mohannad-alkhdoor.org/#person"
+      "breadcrumb": {
+        "@id": "https://mohannadalkhdoor.github.io/#breadcrumb"
       },
+      "about": [
+        {
+          "@id": "https://www.mohannad-alkhdoor.org/#person"
+        },
+        {
+          "@id": "https://www.mohannad-alkhdoor.org/#blog"
+        }
+      ],
       "mainEntity": {
         "@id": "https://www.mohannad-alkhdoor.org/#person"
       },
+      "hasPart": [
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24383073#article"
+        },
+        {
+          "@id": "https://doi.org/10.5281/zenodo.24900458#article"
+        }
+      ],
       "significantLink": [
         "https://www.mohannad-alkhdoor.org/",
         "https://www.mohannad-alkhdoor.org/p/blog-page.html",
         "https://doi.org/10.5281/zenodo.24383073",
-        "https://doi.org/10.5281/zenodo.24637531"
+        "https://doi.org/10.5281/zenodo.24900458"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://mohannadalkhdoor.github.io/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "دليل مهند الخضور",
+          "item": "https://mohannadalkhdoor.github.io/"
+        }
       ]
     },
     {
@@ -99,6 +127,21 @@
       }
     },
     {
+      "@type": "Blog",
+      "@id": "https://www.mohannad-alkhdoor.org/#blog",
+      "url": "https://www.mohannad-alkhdoor.org/",
+      "name": "مدونة مهند الخضور",
+      "description": "مذكراتي المهنية من واقع عملي: تعرض مواقف قد يستفاد منها لتجنب الأخطاء، ونقدا صريحا لممارسات بعض مؤسسات القطاع الخاص: بهدف فهم عقلية المؤسسات بعيدا عن التنظير.",
+      "inLanguage": "ar-JO",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiYkxG0s9rdNc2M4jTEdyCWBt8-5dkjHPi-vnGJxpcFBI6TsWHFGW6eDKKOUOnff1DlrTZLQik3sFnJbC8TESQpA15wh4MHPraDnj07feGL9-Uvy4KzPsRXyhs_-1cm3Z2CNEJvc7AKuHJ7TZ2If342JyNXFO1awIoTgdP-HZ1p3QBxmP7ZfBLCj7FKMSE/s1200/1000678620.webp",
+      "author": {
+        "@id": "https://www.mohannad-alkhdoor.org/#person"
+      },
+      "publisher": {
+        "@id": "https://www.mohannad-alkhdoor.org/#publisher"
+      }
+    },
+    {
       "@type": "Person",
       "@id": "https://www.mohannad-alkhdoor.org/#person",
       "name": "مهند الخضور",
@@ -111,6 +154,9 @@
         "Abu Zaina"
       ],
       "url": "https://www.mohannad-alkhdoor.org/p/blog-page.html",
+      "mainEntityOfPage": {
+        "@id": "https://mohannadalkhdoor.github.io/#webpage"
+      },
       "description": "خبير رقابة وتأمين طبي واستراتيجي أردني، ومشرف مركز التحكم والسيطرة في دائرة الرقابة الداخلية بسلطة المياه. شغل سابقاً منصب مدير تأمينات ورئيس مناوبين إداريين في مستشفيات خاصة، وهو باحث مستقل وكاتب مذكرات مهنية موثقة، بخبرة تتجاوز 16 عاماً",
       "jobTitle": "مشرف مركز التحكم والسيطرة - دائرة الرقابة الداخلية",
       "hasOccupation": {
@@ -167,7 +213,7 @@
         },
         {
           "@type": "Thing",
-          "name": "Hospital Management",
+          "name": "Health Administration",
           "sameAs": "https://www.wikidata.org/wiki/Q1137608"
         },
         {
@@ -187,7 +233,6 @@
         }
       ],
       "sameAs": [
-        "https://www.mohannad-alkhdoor.org/",
         "https://www.blogger.com/profile/05656382861774489773",
         "https://www.wikidata.org/wiki/Q139604923",
         "https://reasonator.toolforge.org/#/Q139604923",
@@ -203,43 +248,132 @@
         "https://www.google.com/search?kgmid=/g/11z6t_9bhz",
         "https://bio.site/alkhdoor",
         "https://medium.com/@alkhdoor24",
-        "https://manhom.com/%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA/%D9%85%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%AE%D8%B6%D9%88%D8%B1/"
+        "https://manhom.com/%D8%B4%D8%AE%D8%B5%D9%8A%D8%A7%D8%AA/%D9%85%D9%87%D9%86%D8%AF-%D8%A7%D9%84%D8%AE%D8%B6%D9%88%D8%B1/",
+        "https://zenodo.org/search?q=metadata.creators.person_or_org.identifiers.identifier%3A0009-0006-2764-596X"
       ]
     },
     {
       "@type": "ScholarlyArticle",
       "@id": "https://doi.org/10.5281/zenodo.24383073#article",
+      "headline": "حوكمة التأمين الصحي الخاص ونزاع التسعيرة في الأردن",
       "name": "حوكمة التأمين الصحي الخاص ونزاع التسعيرة في الأردن",
+      "genre": "Working paper",
       "author": {
-        "@id": "https://www.mohannad-alkhdoor.org/#person"
+        "@type": "Person",
+        "@id": "https://www.mohannad-alkhdoor.org/#person",
+        "name": "مهند الخضور"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Zenodo",
         "url": "https://zenodo.org/"
       },
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Jordan"
+      },
+      "isPartOf": [
+        {
+          "@type": "DataCatalog",
+          "name": "OpenAIRE"
+        },
+        {
+          "@id": "https://mohannadalkhdoor.github.io/#webpage"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
       "datePublished": "2026-11-20T00:00:00+03:00",
       "url": "https://doi.org/10.5281/zenodo.24383073",
-      "identifier": "https://doi.org/10.5281/zenodo.24383073",
-      "sameAs": "https://www.academia.edu/181371613/%D8%AD%D9%88%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B5%D8%AD%D9%8A_%D8%A7%D9%84%D8%AE%D8%A7%D8%B5_%D9%88%D9%86%D8%B2%D8%A7%D8%B9_%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.24383073"
+      },
+      "sameAs": [
+        "https://zenodo.org/records/24383073",
+        "https://www.academia.edu/181371613/%D8%AD%D9%88%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86_%D8%A7%D9%84%D8%B5%D8%AD%D9%8A_%D8%A7%D9%84%D8%AE%D8%A7%D8%B5_%D9%88%D9%86%D8%B2%D8%A7%D8%B9_%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%A3%D8%B1%D8%AF%D9%86"
+      ],
       "inLanguage": "ar"
     },
     {
       "@type": "ScholarlyArticle",
-      "@id": "https://doi.org/10.5281/zenodo.24637531#article",
+      "@id": "https://doi.org/10.5281/zenodo.24900458#article",
+      "headline": "حوكمة المفصل المالي وأثر خلل التعيين والرقابة في التعثر المؤسسي",
       "name": "حوكمة المفصل المالي وأثر خلل التعيين والرقابة في التعثر المؤسسي",
+      "abstract": "تقدم هذه الورقة الميدانية تشخيصاً مؤسسياً وتحليلياً معمقاً لظاهرة «المسؤول المالي غير المؤهل» بوصفها أحد أخطر محركات التعثر الداخلي وتآكل المؤسسات، مستندةً إلى معايشة ميدانية ممتدة في قطاعات خدمية حساسة أبرزها القطاعان الصحي والتأميني. تفكك الدراسة خمسة أنماط مترابطة تفسر آلية الانهيار من الداخل: خلل التعيين المعاكس والتنكّر للقيادات التي صنعت الفرص، والخواء الفني والجمود الفكري خلف واجهة المنصب، وازدواجية السلوك وإدارة المنشأة بشبكات الوشاية، وشخصنة العقود وصناعة السيولة الوهمية عبر حبس مستحقات الأطباء والموردين وتجميل المؤشرات المالية، وصولاً إلى العزلة المهنية والحسد المرضي. وتخلص الدراسة إلى أن سقوط المؤسسات لا يحتاج إلى أزمة خارجية بقدر ما ينتج عن غياب الحوكمة والرقابة الفعلية وتسليم المفاصل المالية والفنية لمن يفتقر إلى الكفاءة والأمانة المهنية.",
+      "genre": "Working paper",
+      "version": "v2",
       "author": {
-        "@id": "https://www.mohannad-alkhdoor.org/#person"
+        "@type": "Person",
+        "@id": "https://www.mohannad-alkhdoor.org/#person",
+        "name": "مهند الخضور"
       },
       "publisher": {
         "@type": "Organization",
         "name": "Zenodo",
         "url": "https://zenodo.org/"
       },
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Jordan"
+      },
+      "isPartOf": [
+        {
+          "@type": "DataCatalog",
+          "name": "OpenAIRE"
+        },
+        {
+          "@id": "https://mohannadalkhdoor.github.io/#webpage"
+        }
+      ],
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "keywords": [
+        "Jordan",
+        "Corporate Governance",
+        "Financial Management",
+        "حوكمة المفصل المالي",
+        "الرقابة الداخلية",
+        "التعثر المؤسسي"
+      ],
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Financial Management",
+          "inDefinedTermSet": "MeSH"
+        },
+        {
+          "@type": "Thing",
+          "name": "Corporate Governance",
+          "sameAs": "https://www.wikidata.org/wiki/Q380767"
+        }
+      ],
       "datePublished": "2026-11-23T00:00:00+03:00",
-      "url": "https://doi.org/10.5281/zenodo.24637531",
-      "identifier": "https://doi.org/10.5281/zenodo.24637531",
-      "sameAs": "https://www.academia.edu/182211519/%D8%AD%D9%88%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A_%D9%88%D8%A3%D8%AB%D8%B1_%D8%AE%D9%84%D9%84_%D8%A7%D9%84%D8%AA%D8%B9%D9%8A%D9%8A%D9%86_%D9%88%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%B9%D8%AB%D8%B1_%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A",
+      "dateModified": "2026-12-06T00:00:00+03:00",
+      "url": "https://doi.org/10.5281/zenodo.24900458",
+      "identifier": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24900458"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.24637530"
+        }
+      ],
+      "sameAs": [
+        "https://doi.org/10.5281/zenodo.24637530",
+        "https://doi.org/10.5281/zenodo.24637531",
+        "https://zenodo.org/records/24900458",
+        "https://www.academia.edu/182211519/%D8%AD%D9%88%D9%83%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%81%D8%B5%D9%84_%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A_%D9%88%D8%A3%D8%AB%D8%B1_%D8%AE%D9%84%D9%84_%D8%A7%D9%84%D8%AA%D8%B9%D9%8A%D9%8A%D9%86_%D9%88%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9_%D9%81%D9%8A_%D8%A7%D9%84%D8%AA%D8%B9%D8%AB%D8%B1_%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D9%8A"
+      ],
+      "isBasedOn": [
+        "https://www.mohannad-alkhdoor.org/2026/11/institutional-collapse-financial-mismanagement.html",
+        "https://www.mohannad-alkhdoor.org/2026/12/internal-control-breakdown-liquidity-drain.html"
+      ],
       "inLanguage": "ar"
     },
     {
@@ -262,7 +396,7 @@
       "logo": {
         "@type": "ImageObject",
         "@id": "https://www.mohannad-alkhdoor.org/#publisherlogo",
-        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEio7ImujjbtogxISIH08Yrl2aznrX9VI2JgCdWJR7HHNDk9WNQ6GPSfANuaORh8sfWApIZZQLxBorawKVQI9IZGd80gdkq-XsZhlBymT6HAB8VKUkdUUAmiBM9KLsOq7sMbqs00apAvboAiS58E_Rf1-F-pgxnVzviZSrvbKiZMnP69jg/s1600/1000607729.webp",
+        "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjKja2PrUfsPWGaNsgP3vJ-zD_NpefECMq3tc6jRNHqJLheGcuLq4RMRQiBY7tLyvpaN4BKwnjIS930ygTU0YbAAQp8mQK6BcDgrLBR6mi6bCdkf8rtrJtyx9wV6GdP1lKaQcJ4paOv-RH6PEkvFFd8w1Td6x8wC49dGrJdL5LaMgmyw/s1600/1000702015.webp",
         "width": 600,
         "height": 600
       },
@@ -271,39 +405,39 @@
         "@id": "https://www.mohannad-alkhdoor.org/#person"
       },
       "contactPoint": {
-        "@id": "https://www.mohannad-alkhdoor.org/#editorialcontact"
+        "@type": "ContactPoint",
+        "contactType": "editorial",
+        "url": "https://www.mohannad-alkhdoor.org/p/blog-page_10.html",
+        "availableLanguage": [
+          "ar",
+          "en"
+        ]
       },
       "publishingPrinciples": "https://www.mohannad-alkhdoor.org/p/blog-page_21.html",
       "correctionsPolicy": "https://www.mohannad-alkhdoor.org/p/blog-page_21.html",
       "actionableFeedbackPolicy": "https://www.mohannad-alkhdoor.org/p/blog-page_21.html",
       "ownershipFundingInfo": "https://www.mohannad-alkhdoor.org/p/blog-page.html"
-    },
-    {
-      "@type": "ContactPoint",
-      "@id": "https://www.mohannad-alkhdoor.org/#editorialcontact",
-      "contactType": "editorial",
-      "url": "https://www.mohannad-alkhdoor.org/p/blog-page_10.html",
-      "availableLanguage": [
-        "ar",
-        "en"
-      ]
     }
   ]
 }
     </script>
 
     <style>
-                :root {
-        --bg-body: #F4F5F7;
-        --card-bg: #FFFFFF;
-        --card-border: #CBD5E1;
-        --accent: #6B1D2F;
-        --accent-hover: #002147;
-        --text-primary: #002147;
-        --text-secondary: #1E293B;
-        --text-muted: #475569;
-        --badge-green: #6B1D2F;
-    }
+        :root {
+            --bg-body: #F4F5F7;
+            --card-bg: #FFFFFF;
+            --card-border: #CBD5E1;
+            --accent: #6B1D2F;
+            --accent-hover: #002147;
+            --accent-soft: #FDF8F8;
+            --accent-border-soft: #E9D5D9;
+            --navy-soft: #F1F5F9;
+            --navy-border-soft: #CBD5E1;
+            --text-primary: #002147;
+            --text-secondary: #1E293B;
+            --text-muted: #475569;
+            --badge-green: #6B1D2F;
+        }
 
         * {
             box-sizing: border-box;
@@ -325,31 +459,32 @@
             margin: 0 auto;
         }
 
-            header {
-        background: linear-gradient(180deg, #FDF8F8 0%, var(--card-bg) 100%);
-        border: 1px solid var(--card-border);
-        border-top: 4px solid #6B1D2F;
-        border-radius: 16px;
-        padding: 32px 20px;
-        text-align: center;
-        margin-bottom: 24px;
-        box-shadow: 0 6px 24px -4px rgba(0, 33, 71, 0.10);
-    }
+        header {
+            background: linear-gradient(180deg, var(--accent-soft) 0%, var(--card-bg) 100%);
+            border: 1px solid var(--card-border);
+            border-top: 4px solid var(--accent);
+            border-radius: 16px;
+            padding: 32px 20px;
+            text-align: center;
+            margin-bottom: 24px;
+            box-shadow: 0 6px 24px -4px rgba(0, 33, 71, 0.10);
+        }
+
         .profile-wrapper {
             display: inline-block;
             margin-bottom: 16px;
         }
 
-            .profile-img {
-        width: 110px;
-        height: 110px;
-        border-radius: 50%;
-        object-fit: cover;
-        border: 3px solid transparent;
-        background: linear-gradient(#FFFFFF, #FFFFFF) padding-box,
-                    linear-gradient(135deg, #002147, #6B1D2F) border-box;
-        box-shadow: 0 8px 20px rgba(0, 33, 71, 0.18);
-    }
+        .profile-img {
+            width: 110px;
+            height: 110px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid transparent;
+            background: linear-gradient(#FFFFFF, #FFFFFF) padding-box,
+                        linear-gradient(135deg, #002147, #6B1D2F) border-box;
+            box-shadow: 0 8px 20px rgba(0, 33, 71, 0.18);
+        }
 
         h1 {
             font-size: 1.45rem;
@@ -377,13 +512,13 @@
         }
 
         .tag {
-            background: #eff6ff;
-            border: 1px solid #bfdbfe;
+            background: var(--navy-soft);
+            border: 1px solid var(--navy-border-soft);
             padding: 4px 12px;
             border-radius: 20px;
             font-size: 0.78rem;
-            font-weight: 500;
-            color: #1e40af;
+            font-weight: 600;
+            color: var(--text-primary);
         }
 
         .search-box {
@@ -409,7 +544,7 @@
 
         .search-input:focus {
             border-color: var(--accent);
-            box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+            box-shadow: 0 0 0 3px rgba(107, 29, 47, 0.14);
         }
 
         .card {
@@ -457,6 +592,13 @@
         .card-p a {
             color: var(--accent);
             font-weight: 600;
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent-border-soft);
+        }
+
+        .card-p a:hover {
+            color: var(--accent-hover);
+            border-bottom-color: var(--accent-hover);
         }
 
         .grid-links {
@@ -482,7 +624,7 @@
         .link-item:focus-visible {
             border-color: var(--accent);
             transform: translateY(-2px);
-            background: #eff6ff;
+            background: var(--accent-soft);
         }
 
         .link-header {
@@ -510,9 +652,17 @@
             color: var(--text-muted);
         }
 
+        .link-date {
+            font-size: 0.74rem;
+            color: var(--accent);
+            font-weight: 600;
+            margin-top: 8px;
+        }
+
         .wikidata-card {
-            background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
-            border: 1px solid #c7d2fe;
+            background: linear-gradient(135deg, #F1F5F9 0%, #FDF8F8 100%);
+            border: 1px solid var(--accent-border-soft);
+            border-right: 4px solid var(--text-primary);
             border-radius: 12px;
             padding: 18px;
             display: flex;
@@ -529,8 +679,8 @@
 
         .wd-id {
             font-family: monospace;
-            font-size: 0.9rem;
-            color: #3730a3;
+            font-size: 0.92rem;
+            color: var(--accent);
             font-weight: 700;
         }
 
@@ -541,7 +691,7 @@
         }
 
         .wd-link {
-            background: #3730a3;
+            background: var(--text-primary);
             color: #ffffff;
             padding: 8px 16px;
             border-radius: 8px;
@@ -553,7 +703,7 @@
         }
 
         .wd-link:hover {
-            background: #312e81;
+            background: var(--accent);
         }
 
         footer {
@@ -615,7 +765,7 @@
             </div>
         </header>
 
-        <form class="search-box" id="searchForm" role="search" toolname="search_alkhdoor_archive" tooldescription="البحث في فهرس وأرشيف مهند الخضور والمذكرات الإدارية والأبحاث المنشورة" onsubmit="return false;">
+        <form class="search-box" id="searchForm" role="search" onsubmit="return false;">
             <label for="searchInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">ابحث في المحتوى والأرشيف</label>
             <input type="search" id="searchInput" name="query" class="search-input" placeholder="ابحث في المحتوى والأرشيف..." autocomplete="off" />
         </form>
@@ -636,7 +786,7 @@
             <section class="card">
                 <h2 class="card-title">المحتوى والنشر الأساسي</h2>
                 <div class="grid-links">
-                    <a href="https://www.mohannad-alkhdoor.org" target="_blank" rel="me noopener" class="link-item">
+                    <a href="https://www.mohannad-alkhdoor.org/" target="_blank" rel="me noopener" class="link-item">
                         <div class="link-header">
                             <span class="link-name">المدونة الإلكترونية</span>
                             <span class="link-arrow">&#8599;</span>
@@ -719,12 +869,12 @@
                         <span class="link-desc">ورقة عمل ميدانية — نُشرت على Zenodo بمعرّف DOI ثابت: <bdi>10.5281/zenodo.24383073</bdi></span>
                     </a>
 
-                    <a href="https://doi.org/10.5281/zenodo.24637531" target="_blank" rel="noopener" class="link-item">
+                    <a href="https://doi.org/10.5281/zenodo.24900458" target="_blank" rel="noopener" class="link-item">
                         <div class="link-header">
                             <span class="link-name">حوكمة المفصل المالي وأثر خلل التعيين والرقابة في التعثر المؤسسي</span>
                             <span class="link-arrow">&#8599;</span>
                         </div>
-                        <span class="link-desc">ورقة عمل ميدانية — نُشرت على Zenodo بمعرّف DOI ثابت: <bdi>10.5281/zenodo.24637531</bdi></span>
+                        <span class="link-desc">ورقة عمل ميدانية (الإصدار المحدّث v2) — نُشرت على Zenodo بمعرّف DOI ثابت: <bdi>10.5281/zenodo.24900458</bdi></span>
                     </a>
                 </div>
             </section>
@@ -742,10 +892,26 @@
 
                     <a href="https://www.facebook.com/mohannad.alkhdoor" target="_blank" rel="me noopener" class="link-item">
                         <div class="link-header">
-                            <span class="link-name">الصفحة الشخصية (Facebook)</span>
+                            <span class="link-name">الحساب الشخصي (Facebook)</span>
                             <span class="link-arrow">&#8599;</span>
                         </div>
                         <span class="link-desc">التواصل المباشر والتفاعل العام</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/mohannad.khdoor" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">الصفحة الرسمية (Facebook Page)</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">منشورات المدونة والتحليلات الإدارية</span>
+                    </a>
+
+                    <a href="https://medium.com/@alkhdoor24" target="_blank" rel="me noopener" class="link-item">
+                        <div class="link-header">
+                            <span class="link-name">منصة Medium</span>
+                            <span class="link-arrow">&#8599;</span>
+                        </div>
+                        <span class="link-desc">الأرشيف الموازي للمقالات والتقارير</span>
                     </a>
 
                     <a href="https://www.google.com/search?q=Mohannad+Alkhdoor&amp;kgmid=/g/11z6t_9bhz" target="_blank" rel="me noopener" class="link-item">
@@ -761,7 +927,7 @@
                             <span class="link-name">ملف Google Maps</span>
                             <span class="link-arrow">&#8599;</span>
                         </div>
-                        <span class="link-desc">مرشد محلي معتمد</span>
+                        <span class="link-desc">مرشد محلي معتمد (المستوى 7)</span>
                     </a>
                 </div>
             </section>
@@ -774,7 +940,7 @@
                 <a href="https://www.mohannad-alkhdoor.org/p/blog-page_21.html">بيان إخلاء المسؤولية</a>
                 <a href="https://www.mohannad-alkhdoor.org/p/blog-page_10.html">تواصل معي</a>
             </nav>
-            <p>آخر تحديث للصفحة: <time datetime="2026-12-04">4 ديسمبر 2026</time></p>
+            <p>آخر تحديث للصفحة: <time datetime="2026-12-10">10 ديسمبر 2026</time></p>
             <p>&copy; جميع الحقوق محفوظة — مهند الخضور | دليل المحتوى والأرشيف</p>
         </footer>
 
@@ -804,6 +970,15 @@
                 return (new DOMParser().parseFromString(html || '', 'text/html').body.textContent || '').trim();
             } catch (e) {
                 return '';
+            }
+        }
+
+        function formatDate(iso) {
+            if (!iso) return '';
+            try {
+                return new Date(iso).toLocaleDateString('ar-JO', { year: 'numeric', month: 'long', day: 'numeric' });
+            } catch (e) {
+                return iso.substring(0, 10);
             }
         }
 
@@ -869,7 +1044,13 @@
                     }
                 }
                 if (!link) continue;
-                matches.push({ title: title, link: link, snippet: snippet.substring(0, 100) + (snippet.length > 100 ? '...' : '') });
+                var pubDate = entry.published ? formatDate(entry.published.$t) : '';
+                matches.push({
+                    title: title,
+                    link: link,
+                    snippet: snippet.substring(0, 100) + (snippet.length > 100 ? '...' : ''),
+                    date: pubDate
+                });
             }
 
             if (!matches.length) { container.style.display = 'none'; return; }
@@ -891,6 +1072,9 @@
                 header.appendChild(el('span', 'link-arrow', '\u2197'));
                 a.appendChild(header);
                 a.appendChild(el('span', 'link-desc', matches[r].snippet));
+                if (matches[r].date) {
+                    a.appendChild(el('span', 'link-date', matches[r].date));
+                }
                 grid.appendChild(a);
             }
             section.appendChild(grid);
