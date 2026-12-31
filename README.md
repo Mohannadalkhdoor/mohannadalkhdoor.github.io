@@ -20,8 +20,8 @@
 [عن الكاتب](https://www.mohannad-alkhdoor.org/p/blog-page.html) · [فهرس المقالات](https://www.mohannad-alkhdoor.org/p/blog-page_29.html)
 
 ## الأعمال البحثية المنشورة - Published Research
-- [حوكمة التأمين الصحي الخاص ونزاع التسعيرة في الأردن](https://doi.org/10.5281/zenodo.24383073) — Zenodo، 2026  
-- [حوكمة المفصل المالي وأثر خلل التعيين والرقابة في التعثر المؤسسي]  (https://doi.org/10.5281/zenodo.25819671). — Zenodo، 2026  
+- [حوكمة التأمين الصحي الخاص ونزاع التسعيرة في الأردن](https://doi.org/10.5281/zenodo.24383073) — Zenodo، 2026
+- [حوكمة المفصل المالي وأثر خلل التعيين والرقابة في التعثر المؤسسي](https://doi.org/10.5281/zenodo.25819671) — Zenodo، 2026  
 
 ## الروابط - Links
 - [صفحة الدليل والأرشيف](https://mohannadalkhdoor.github.io/)  
